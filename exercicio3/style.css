@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+div {
+    background: #e9d9d9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #a09d9d;
+}
+
+input,
+button {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 100%;
+}
